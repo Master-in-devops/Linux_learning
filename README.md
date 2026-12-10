@@ -118,3 +118,5 @@ tail -f app.log | grep error
 docker logs -f $(docker ps -q | head -1)
 kubectl get pods | grep CrashLoop
 df -h | grep -v tmpfs
+
+this is the notes i have added for my learning purpose 
