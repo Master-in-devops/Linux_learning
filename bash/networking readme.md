@@ -262,3 +262,5 @@ Think of a VPC as your **private house in the cloud**:
 * Internet Gateway → Main Gate
 * Security Groups → Door Locks
 * NACL → Security Guard
+
+* This is the notes for Networking in Devops 
